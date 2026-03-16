@@ -1,0 +1,502 @@
+[
+  {
+    "name": "Knightly Electrical Services",
+    "category": "Electrician",
+    "location": "Alpharetta, GA",
+    "websiteStatus": "NONE \u2014 Facebook only (facebook.com/KnightlyServices)",
+    "source": "V1",
+    "stage": "Demo Scheduled",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "George The Plumber",
+    "category": "Plumber",
+    "location": "Alpharetta, GA",
+    "websiteStatus": "NONE \u2014 Facebook only (facebook.com/GeorgeThePlumber)",
+    "source": "V1",
+    "stage": "Prospect Contacted",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "The Neighborhood Plumber (Scott Findlay)",
+    "category": "Plumber",
+    "location": "Roswell, GA",
+    "websiteStatus": "NONE \u2014 Facebook only (98 likes)",
+    "source": "V1",
+    "stage": "Prospect Contacted",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Anastasia Plumbing Services",
+    "category": "Plumber",
+    "location": "Alpharetta, GA",
+    "websiteStatus": "NONE \u2014 Facebook only (127 likes)",
+    "source": "V1",
+    "stage": "Prospect Contacted",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Phoenix Plumbing, LLC",
+    "category": "Plumber",
+    "location": "Roswell, GA",
+    "websiteStatus": "NONE \u2014 Facebook only (44 likes)",
+    "source": "V1",
+    "stage": "Proposal Sent",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Drain Doctor Plumbing & Drain Cleaning",
+    "category": "Plumber / Drain Service",
+    "location": "Roswell, GA",
+    "websiteStatus": "NONE \u2014 Facebook only (177 likes)",
+    "source": "V1",
+    "stage": "Demo Scheduled",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "G.A. Landscaping",
+    "category": "Landscaping",
+    "location": "Alpharetta / Roswell, GA",
+    "websiteStatus": "NONE \u2014 Facebook only (197 likes)",
+    "source": "V1",
+    "stage": "Proposal Sent",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Home Tech (HVAC/Handyman)",
+    "category": "HVAC / Handyman",
+    "location": "Alpharetta, GA",
+    "websiteStatus": "NONE \u2014 Yelp listing only",
+    "source": "V1",
+    "stage": "Prospect Contacted",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "SP Heating & Air",
+    "category": "HVAC",
+    "location": "Alpharetta, GA area",
+    "websiteStatus": "Needs verification \u2014 appeared in Yelp top 10 without prominent website link",
+    "source": "V1",
+    "stage": "Prospect Contacted",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Shark Plumbing LLC",
+    "category": "Plumber",
+    "location": "Alpharetta, GA area",
+    "websiteStatus": "Needs verification \u2014 appeared in Yelp search, bilingual service (SE HABLA ESPA\u00d1OL)",
+    "source": "V1",
+    "stage": "Prospect Contacted",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Additional Home Solutions",
+    "category": "Handyman / Remodeling",
+    "location": "Cumming / Johns Creek, GA",
+    "websiteStatus": "callahs.com (returned 406 error \u2014 site issues)",
+    "source": "V1",
+    "stage": "Prospect Contacted",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Cumming Roofing Company",
+    "category": "Roofing",
+    "location": "Cumming, GA",
+    "websiteStatus": "Needs verification \u2014 Yelp-heavy presence",
+    "source": "V1",
+    "stage": "Demo Scheduled",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Tom and Jerry's Roofing",
+    "category": "Roofing",
+    "location": "Alpharetta, GA area",
+    "websiteStatus": "Needs verification",
+    "source": "V1",
+    "stage": "Prospect Contacted",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "R Tillery Heating & Air",
+    "category": "HVAC",
+    "location": "Alpharetta, GA area",
+    "websiteStatus": "Needs verification \u2014 appeared in Yelp commercial HVAC results",
+    "source": "V1",
+    "stage": "Prospect Contacted",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Hometown Heating & Air",
+    "category": "HVAC",
+    "location": "Alpharetta, GA area",
+    "websiteStatus": "Needs verification",
+    "source": "V1",
+    "stage": "Demo Scheduled",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Alpha Lan Medical Spa",
+    "category": "MedSpa",
+    "location": "Johns Creek, GA",
+    "websiteStatus": "alphalanmedspa.net (basic \u2014 needs audit)",
+    "source": "V1",
+    "stage": "Demo Scheduled",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "SAHA Med Spa",
+    "category": "MedSpa",
+    "location": "Johns Creek, GA",
+    "websiteStatus": "sahamedspa.com (exists but design quality needs audit)",
+    "source": "V1",
+    "stage": "Prospect Contacted",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Baltic Deli (also serves as caf\u00e9/restaurant)",
+    "category": "Restaurant / Deli",
+    "location": "Roswell, GA (Old Alabama Rd)",
+    "websiteStatus": "NONE \u2014 Listed on DowntownRoswell.com with only phone and Facebook link",
+    "source": "V1",
+    "stage": "Demo Scheduled",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Minstons Jamaican Deli",
+    "category": "Restaurant",
+    "location": "Alpharetta / Roswell area",
+    "websiteStatus": "Needs verification \u2014 appeared in Yelp results",
+    "source": "V1",
+    "stage": "Proposal Sent",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Fry Me 2 The Moon",
+    "category": "Restaurant",
+    "location": "Alpharetta area",
+    "websiteStatus": "Needs verification",
+    "source": "V1",
+    "stage": "Prospect Contacted",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Fresco Cantina Grille",
+    "category": "Restaurant",
+    "location": "Roswell, GA",
+    "websiteStatus": "Needs verification",
+    "source": "V1",
+    "stage": "Proposal Sent",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Bey Mediterranean",
+    "category": "Restaurant",
+    "location": "Roswell, GA (1035 Alpharetta St)",
+    "websiteStatus": "BeyMediterranean.com (listed on DowntownRoswell.com)",
+    "source": "V1",
+    "stage": "Proposal Sent",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Loyal Q and Brew",
+    "category": "Restaurant / BBQ",
+    "location": "Alpharetta area",
+    "websiteStatus": "Needs verification",
+    "source": "V1",
+    "stage": "Prospect Contacted",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Old Milton Dental (Dr. Corey Mazer)",
+    "category": "Dentist",
+    "location": "Alpharetta, GA (Exit 10)",
+    "websiteStatus": "Needs verification",
+    "source": "V1",
+    "stage": "Prospect Contacted",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Polish Dental Center",
+    "category": "Dentist",
+    "location": "Johns Creek, GA",
+    "websiteStatus": "Needs verification \u2014 appeared on Yellow Pages",
+    "source": "V1",
+    "stage": "Deal Closed",
+    "projectedRevenue": 449,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "R. Lee Pennington, CPA, LLC",
+    "category": "Accounting / CPA",
+    "location": "Atlanta/Alpharetta area",
+    "websiteStatus": "cpapennington.com (exists \u2014 needs quality audit)",
+    "source": "V1",
+    "stage": "Prospect Contacted",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Pro-Fi 20/20 (Dental CPAs)",
+    "category": "Accounting / CPA",
+    "location": "Suwanee, GA (serves Alpharetta area)",
+    "websiteStatus": "profi2020.com (exists \u2014 needs quality audit)",
+    "source": "V1",
+    "stage": "Prospect Contacted",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "ITS by Jay (Residential Electrician)",
+    "category": "Electrician / IT Services",
+    "location": "Alpharetta / Milton / Roswell / Johns Creek",
+    "websiteStatus": "itsbyjay.com (exists \u2014 basic)",
+    "source": "V1",
+    "stage": "Prospect Contacted",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Crafty Canuck Handyman LLC",
+    "category": "Handyman",
+    "location": "Roswell / Johns Creek / Alpharetta",
+    "websiteStatus": "craftycanuckhandyman.com (exists \u2014 audit quality)",
+    "source": "V1",
+    "stage": "Prospect Contacted",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "JB Pro Handyman",
+    "category": "Handyman",
+    "location": "Cumming / Alpharetta / Johns Creek",
+    "websiteStatus": "jbprohandyman.net (exists \u2014 basic)",
+    "source": "V1",
+    "stage": "Prospect Contacted",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Jerusalem Bakery & Grill",
+    "category": "Restaurant / Bakery (Halal)",
+    "location": "Alpharetta, GA",
+    "websiteStatus": "NONE \u2014 Facebook only (2,072 likes, 3,907 check-ins)",
+    "source": "V2",
+    "stage": "Prospect Contacted",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Ethiopiques Cafe and Restaurant",
+    "category": "Restaurant (Ethiopian)",
+    "location": "Johns Creek, GA",
+    "websiteStatus": "NONE \u2014 Facebook only (1,195 likes, 610 check-ins)",
+    "source": "V2",
+    "stage": "Demo Scheduled",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Immeasurable Soul Food And Bar",
+    "category": "Restaurant / Bar (Soul Food)",
+    "location": "Roswell, GA (1010 Mansell Rd Ste 180)",
+    "websiteStatus": "NONE \u2014 Facebook only (423 likes)",
+    "source": "V2",
+    "stage": "Prospect Contacted",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "The Little Flour Bakery",
+    "category": "Bakery",
+    "location": "Alpharetta, GA (serves Roswell, Cumming, Johns Creek, Milton)",
+    "websiteStatus": "NONE \u2014 Facebook only (197 likes)",
+    "source": "V2",
+    "stage": "Deal Closed",
+    "projectedRevenue": 349,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Aachi's Indian Restaurant & Bakery",
+    "category": "Restaurant / Bakery (Indian)",
+    "location": "Johns Creek / Alpharetta, GA",
+    "websiteStatus": "NONE \u2014 Facebook only (1,939 likes, 900 check-ins)",
+    "source": "V2",
+    "stage": "Demo Scheduled",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Paw Addicts Pet Care Services",
+    "category": "Pet Grooming / Pet Care",
+    "location": "Roswell, GA area",
+    "websiteStatus": "NONE \u2014 HomeGuide listing only",
+    "source": "V2",
+    "stage": "Proposal Sent",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Dog Wash Cafe Pet Spa \u2014 Johns Creek",
+    "category": "Pet Grooming / Pet Spa",
+    "location": "Johns Creek, GA",
+    "websiteStatus": "Needs verification \u2014 Yelp-heavy presence",
+    "source": "V2",
+    "stage": "Demo Scheduled",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Alpha Nail Spa",
+    "category": "Nail Salon",
+    "location": "Johns Creek, GA",
+    "websiteStatus": "NONE \u2014 Facebook only (126 likes, 105 check-ins)",
+    "source": "V2",
+    "stage": "Proposal Sent",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Paws N Pearls",
+    "category": "Pet Grooming",
+    "location": "Alpharetta, GA",
+    "websiteStatus": "Needs verification \u2014 Yelp top 10 for Alpharetta pet groomers",
+    "source": "V2",
+    "stage": "Demo Scheduled",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "T Hair Salon \u2014 Alpharetta/Johns Creek",
+    "category": "Hair Salon",
+    "location": "Alpharetta / Johns Creek, GA",
+    "websiteStatus": "NONE \u2014 Facebook only (449 likes, 145 check-ins)",
+    "source": "V2",
+    "stage": "Proposal Sent",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Hair by Mary Davila",
+    "category": "Hair Salon (Specialist)",
+    "location": "Johns Creek, GA",
+    "websiteStatus": "NONE \u2014 Facebook only (176 likes)",
+    "source": "V2",
+    "stage": "Prospect Contacted",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Juanita's Hair Salon",
+    "category": "Hair Salon",
+    "location": "Alpharetta, GA",
+    "websiteStatus": "NONE \u2014 Facebook only (478 likes, 63 check-ins)",
+    "source": "V2",
+    "stage": "Prospect Contacted",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Salon Doremi",
+    "category": "Full Service Hair Salon",
+    "location": "Johns Creek, GA",
+    "websiteStatus": "NONE \u2014 Facebook only (931 likes, 1,360 check-ins)",
+    "source": "V2",
+    "stage": "Prospect Contacted",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "hairbar salon",
+    "category": "Full Service Salon / Makeup Bar",
+    "location": "Johns Creek, GA (serves Suwanee, Duluth, Alpharetta, North Fulton)",
+    "websiteStatus": "NONE \u2014 Facebook only",
+    "source": "V2",
+    "stage": "Prospect Contacted",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Alex Auto Inc.",
+    "category": "Auto Repair",
+    "location": "Alpharetta / Milton, GA",
+    "websiteStatus": "Needs verification \u2014 appears in Yelp top 10 for Alpharetta and Milton auto repair",
+    "source": "V2",
+    "stage": "Prospect Contacted",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Ozzi's Automotive",
+    "category": "Auto Repair",
+    "location": "Alpharetta, GA",
+    "websiteStatus": "Needs verification \u2014 appears in Yelp top 10 for Alpharetta",
+    "source": "V2",
+    "stage": "Prospect Contacted",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Alpharetta Auto Service Center",
+    "category": "Auto Repair",
+    "location": "Johns Creek, GA (10885 Jones Bridge Rd)",
+    "websiteStatus": "Needs verification \u2014 Yelp listing with 20 reviews, 12 photos",
+    "source": "V2",
+    "stage": "Prospect Contacted",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Body By Design Fitness Studio",
+    "category": "Fitness Studio / Personal Training",
+    "location": "Alpharetta / Roswell, GA",
+    "websiteStatus": "Needs verification \u2014 appears in Yelp top 10 for both Alpharetta gyms and Roswell fitness studios",
+    "source": "V2",
+    "stage": "Demo Scheduled",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Vitality Method Pilates Studio",
+    "category": "Pilates Studio",
+    "location": "Johns Creek, GA area",
+    "websiteStatus": "Needs verification \u2014 ClassPass listed",
+    "source": "V2",
+    "stage": "Prospect Contacted",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  },
+  {
+    "name": "Truth In Motion Yoga",
+    "category": "Yoga Studio",
+    "location": "Roswell, GA (1875 Old Alabama Rd, Suite 845)",
+    "websiteStatus": "truthinmotionyoga.com (exists \u2014 needs quality audit)",
+    "source": "V2",
+    "stage": "Prospect Contacted",
+    "projectedRevenue": 0,
+    "notes": "North Fulton outreach list"
+  }
+]

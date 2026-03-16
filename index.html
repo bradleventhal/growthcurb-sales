@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GrowthCurb Sales Pipeline Tracker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>GrowthCurb Sales Pipeline Tracker</h1>
+    <p>North Fulton Prospect Pipeline (50 prospects)</p>
+  </header>
+
+  <section id="kpis" class="kpis"></section>
+
+  <section class="card filters">
+    <label>Stage
+      <select id="stageFilter"><option value="">All</option></select>
+    </label>
+    <label>Search
+      <input id="searchFilter" placeholder="Prospect, category, location..." />
+    </label>
+  </section>
+
+  <section class="card">
+    <table>
+      <thead>
+        <tr>
+          <th>Prospect</th>
+          <th>Category</th>
+          <th>Location</th>
+          <th>Website Status</th>
+          <th>Stage</th>
+          <th>Projected Revenue</th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
